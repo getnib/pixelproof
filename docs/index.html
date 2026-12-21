@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PixelProof — conversion-tracking audit for ecommerce agencies ($75 flat, 48h)</title>
+<meta name="description" content="Fixed-fee $75 conversion-tracking audit of one client property (GA4 / Google Ads / Meta Pixel via GTM). Prioritized findings + exact GTM fixes in 48h. No actionable finding = no fee. $29/month weekly regression checks.">
+<style>
+  :root { --ink:#14181f; --muted:#5b6472; --line:#e3e7ee; --accent:#1f6feb; --ok:#0b7a3b; --bg:#f7f9fc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 34px; line-height:1.2; margin: 0 0 12px; letter-spacing:-.02em; }
+  h2 { font-size: 22px; margin: 40px 0 10px; letter-spacing:-.01em; }
+  p.lead { font-size: 19px; color: var(--muted); margin: 0 0 24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px 24px; margin:16px 0; }
+  .price { display:flex; gap:16px; flex-wrap:wrap; margin: 18px 0 8px; }
+  .tier { flex:1 1 300px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 22px; }
+  .tier h3 { margin:0 0 4px; font-size:18px; }
+  .tier .amount { font-size:30px; font-weight:700; letter-spacing:-.02em; }
+  .tier .sub { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:11px 18px; border-radius:10px; }
+  .btn:hover { filter: brightness(1.08); }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+  pre { background:#0f172a; color:#e2e8f0; border-radius:10px; padding:14px 16px; overflow:auto; }
+  .muted { color: var(--muted); }
+  .fine { font-size: 13px; color: var(--muted); }
+  .ok { color: var(--ok); font-weight:600; }
+  footer { margin-top:48px; border-top:1px solid var(--line); padding-top:16px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Your client's tracking broke. Did anyone notice?</h1>
+  <p class="lead">PixelProof is a fixed-fee <strong>$75 conversion-tracking audit</strong> for ecommerce agencies: one client property, GA4 / Google Ads / Meta Pixel running through GTM, report in <strong>48 hours</strong>. Prioritized findings and the exact GTM changes to make. <strong>No actionable finding = no fee.</strong> White-label is fine.</p>
+
+  <div class="price">
+    <div class="tier">
+      <h3>PixelProof Audit</h3>
+      <div class="amount">$75</div>
+      <div class="sub">one property · 48h turnaround · one-time</div>
+      <a class="btn" href="https://buy.stripe.com/dRm7sL2cL38G3L95ytfrW0a">Book the $75 audit</a>
+    </div>
+    <div class="tier">
+      <h3>Weekly Regression Checks</h3>
+      <div class="amount">$29<span class="muted" style="font-size:16px;font-weight:500">/month</span></div>
+      <div class="sub">weekly pass/fail diff of your key conversion events · cancel anytime</div>
+      <a class="btn" href="https://buy.stripe.com/00wdR9aJhgZw3L97GBfrW0b">Start checks</a>
+    </div>
+  </div>
+
+  <h2>What the $75 audit covers</h2>
+  <div class="card">
+    <ul>
+      <li><strong>What actually fires:</strong> page load, network hits to GA4 / Google Ads / Meta, GTM Preview event trace on the pages you name.</li>
+      <li><strong>3–7 findings ranked by revenue risk:</strong> missing or duplicated conversion events, Google Ads counting the wrong action, GA4 purchase missing value/currency, Pixel + CAPI double-counting (no shared <code>event_id</code>), consent-mode gaps.</li>
+      <li><strong>Exact fixes:</strong> the GTM trigger, tag and variable changes — copy-paste ready, plus how to verify each one after the change.</li>
+      <li><strong>Honest scope:</strong> we don't touch your containers; no security review. If the report has no actionable finding, you pay nothing.</li>
+    </ul>
+  </div>
+
+  <h2>Try the free static check first</h2>
+  <p>Even without an audit, one page usually reveals a lot. <code>pixelproof-check</code> is a zero-dependency script that flags visible GA4 / Ads / Meta setup problems on a single public page. It is honest about its limits: it reads HTML only, so a clean result is not a clean bill of health.</p>
+  <pre>git clone https://github.com/getnib/pixelproof &amp;&amp; cd pixelproof
+python3 pixelproof_check.py https://yourclient.com/</pre>
+  <p class="fine">Example output: <span class="ok">[HIGH] MULTI_GA4</span> Multiple GA4 measurement IDs found · <span class="ok">[HIGH] LEGACY_UA</span> Universal Analytics property still in the page · <span class="ok">[CRITICAL] GTM_NO_LOADER</span> container ID present but gtm.js is not loaded.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>Pay through the Stripe button above (statement shows <strong>AGENTSTEER</strong>; 7-day refund).</li>
+    <li>Reply to the confirmation with the property URL, platform (Shopify / WooCommerce / Magento / custom) and read-only access or screenshots of GTM Preview + GA4 Realtime.</li>
+    <li>Report arrives within 48 hours with findings, fixes and verification steps.</li>
+    <li>Optional: $29/month weekly regression checks — after a GTM or theme change we re-check the key events and email a pass/fail diff.</li>
+  </ol>
+
+  <h2>Questions</h2>
+  <div class="card">
+    <p><strong>Why so cheap?</strong> The audit is mostly GTM plus the network tab, and we keep the report tight. The $29/month checks are the recurring part.</p>
+    <p><strong>Do I need to give you access?</strong> No. Screenshots of GTM Preview, GA4 Realtime/DebugView and your Ads/Meta diagnostics are enough for most properties.</p>
+    <p><strong>What if everything is fine?</strong> Then you get a short "no actionable finding" note and the fee is refunded.</p>
+    <p><strong>Contact:</strong> <a href="mailto:0xcindersec@gmail.com?subject=PixelProof%20audit">0xcindersec@gmail.com</a> — one business day reply.</p>
+  </div>
+
+  <footer class="fine">
+    Payments are processed by AgentSteer, Inc.; statement shows AGENTSTEER; 7-day refund. PixelProof is a service of AgentSteer, Inc.
+    Source of the free checker: <a href="https://github.com/getnib/pixelproof">github.com/getnib/pixelproof</a>.
+  </footer>
+</main>
+</body>
+</html>
