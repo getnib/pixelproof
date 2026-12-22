@@ -68,6 +68,13 @@
 python3 pixelproof_check.py https://yourclient.com/</pre>
   <p class="fine">Example output: <span class="ok">[HIGH] MULTI_GA4</span> Multiple GA4 measurement IDs found · <span class="ok">[HIGH] LEGACY_UA</span> Universal Analytics property still in the page · <span class="ok">[CRITICAL] GTM_NO_LOADER</span> container ID present but gtm.js is not loaded.</p>
 
+  <h2>Fixes we've helped land upstream</h2>
+  <div class="card">
+    <ul>
+      <li><a href="https://github.com/mage-os/module-shopping-feed/issues/43">mage-os/module-shopping-feed #43</a> — the CLI <code>generate</code> command marked configurable children <code>out_of_stock</code> when the parent wasn't on the default store's website. <span class="ok">Closed as completed</span> on 22 Dec 2026 (14:33Z) and fixed by <a href="https://github.com/mage-os/module-shopping-feed/pull/50">upstream PR #50</a>, "Keep configurable stock consistent between CLI and cron".</li>
+    </ul>
+  </div>
+
   <h2>How it works</h2>
   <ol>
     <li>Pay through the Stripe button above (statement shows <strong>AGENTSTEER</strong>; 7-day refund).</li>
