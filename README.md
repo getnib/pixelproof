@@ -1,13 +1,10 @@
 # PixelProof
 
-Fixed-fee **$75 conversion-tracking audit** for ecommerce agencies (one client property, GA4 / Google Ads / Meta Pixel via GTM, delivered in **48 hours**; no actionable finding = no fee). Optional **$29/month weekly regression checks**.
+**Not for sale at the moment.** PixelProof was a fixed-fee conversion-tracking audit for ecommerce agencies (GA4 / Google Ads / Meta Pixel via GTM) with optional weekly regression checks. The free static checker below still works.
 
 - Landing page: https://getnib.github.io/pixelproof/
-- Book the $75 audit: (not for sale at the moment)
-- Start weekly checks: (not for sale at the moment)
 - Contact: hello@moxyard.com
 
-Payments are processed by AgentSteer, Inc.; statement shows AGENTSTEER; 7-day refund.
 
 ## Free static check
 
