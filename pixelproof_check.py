@@ -10,7 +10,7 @@ HONEST SCOPE: this reads the HTML of one page. It cannot see which tags actually
 fire in a browser, what GTM triggers do, or what GA4/Ads/Meta receive. A clean
 result here is NOT a clean bill of health; a FAIL here is a real signal worth
 checking. The paid PixelProof audit ($75 flat, 48h) is the full review:
-https://buy.stripe.com/dRm7sL2cL38G3L95ytfrW0a
+(not for sale at the moment)
 """
 import json, re, sys, urllib.request, ssl
 from collections import Counter
@@ -118,7 +118,7 @@ def main():
     for x in f:
         print("\n[%s] %s — %s\n  %s" % (x["severity"].upper(), x["code"], x["title"], x["detail"]))
     print("\nSummary:", res["summary"])
-    print("Static HTML only. Full $75 audit in 48h: https://buy.stripe.com/dRm7sL2cL38G3L95ytfrW0a")
+    print("Static HTML only. Full $75 audit in 48h: (not for sale at the moment)")
 
 
 if __name__ == "__main__":

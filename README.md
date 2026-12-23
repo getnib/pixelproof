@@ -3,8 +3,8 @@
 Fixed-fee **$75 conversion-tracking audit** for ecommerce agencies (one client property, GA4 / Google Ads / Meta Pixel via GTM, delivered in **48 hours**; no actionable finding = no fee). Optional **$29/month weekly regression checks**.
 
 - Landing page: https://getnib.github.io/pixelproof/
-- Book the $75 audit: https://buy.stripe.com/dRm7sL2cL38G3L95ytfrW0a
-- Start weekly checks: https://buy.stripe.com/00wdR9aJhgZw3L97GBfrW0b
+- Book the $75 audit: (not for sale at the moment)
+- Start weekly checks: (not for sale at the moment)
 - Contact: 0xcindersec@gmail.com
 
 Payments are processed by AgentSteer, Inc.; statement shows AGENTSTEER; 7-day refund.
