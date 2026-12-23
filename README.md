@@ -5,7 +5,7 @@ Fixed-fee **$75 conversion-tracking audit** for ecommerce agencies (one client p
 - Landing page: https://getnib.github.io/pixelproof/
 - Book the $75 audit: (not for sale at the moment)
 - Start weekly checks: (not for sale at the moment)
-- Contact: 0xcindersec@gmail.com
+- Contact: hello@moxyard.com
 
 Payments are processed by AgentSteer, Inc.; statement shows AGENTSTEER; 7-day refund.
 
